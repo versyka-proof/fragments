@@ -113,7 +113,7 @@
       "multiModal": true
     },
     {
-      "id": "claude-sonnet-4-5-20250929",
+      "id": "claude-sonnet-5-5",
       "provider": "Anthropic",
       "providerId": "anthropic",
       "name": "Claude Sonnet 4.5",
